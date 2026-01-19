@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Formulario de Prueba</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
 </head>
 <body>
     <form action="">
@@ -20,7 +22,15 @@
         <label for="address">Ciudad</label>
         <input type="text" id="Ciudad" name="Ciudad" required>
         <label for="gender">Genero</label>
-        <input type="text" id="Genero" name="Genero" required>
+        <input type="text" id="Genero" name="Genero" list="Genero" required>
+        <datalist id="Genero">
+            <option value="Masculino">
+            <option value="Femenino">
+        </datalist>
+        <label for="button">Registarse</label>
+        <input type="submit" id="button" name="button">
+
+
 
     </form>
 </body>
